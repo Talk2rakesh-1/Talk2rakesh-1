@@ -8,6 +8,12 @@ My portfolio demonstrates SwiftUI and Swift Concurrency, offline-first mobile de
 
 ### Native iOS
 
+#### [Connectivity Diary](https://github.com/Talk2rakesh-1/connectivity-diary-ios)
+
+SwiftUI session journal for iOS network path changes. Published December 8, 2026. Unsigned iOS build passed locally. Interactive device testing is pending.
+
+[GitHub build status](https://github.com/Talk2rakesh-1/connectivity-diary-ios/actions/workflows/ci.yml)
+
 #### [OverlapWindow](https://github.com/Talk2rakesh-1/overlap-window-ios)
 
 A native SwiftUI meeting-time planner for declared local work hours across time zones.
@@ -60,6 +66,12 @@ An offline-capable SwiftUI app for official NHTSA vehicle safety-recall searches
 [![Recall Ready CI](https://github.com/Talk2rakesh-1/recall-ready-ios/actions/workflows/ci.yml/badge.svg)](https://github.com/Talk2rakesh-1/recall-ready-ios/actions/workflows/ci.yml)
 
 ### Applied and Agentic AI
+
+#### [Extraction Scorecard](https://github.com/Talk2rakesh-1/extraction-scorecard)
+
+Local Python regression evaluator for structured model outputs. Published December 8, 2026. Three local unit tests passed. The README includes a CLI example.
+
+[GitHub test status](https://github.com/Talk2rakesh-1/extraction-scorecard/actions/workflows/ci.yml)
 
 #### [LabelBudget](https://github.com/Talk2rakesh-1/label-budget)
 
